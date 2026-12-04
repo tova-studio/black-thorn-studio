@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-04T02:08:26.090Z",
+  "slug": "btschch",
+  "name": "Black Thorn Studio",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Tattoo studios",
+    "niche": "tattoo studios",
+    "group": "Beauty & wellness"
+  },
+  "contact": {
+    "phone": "+64273015888",
+    "email": "admin@btschch.com",
+    "address": "401 Main South Road, Hornby, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/100883275742289",
+    "instagram": "https://www.instagram.com/blackthornchch"
+  },
+  "about": {
+    "overview": "Our studio offers a welcoming and comfortable environment where you can feel at ease throughout the tattooing process.",
+    "tagline": "Home | BLACK THORN STUDIO 2.0",
+    "services": [
+      "Black Thorn Studio",
+      "Follow us on Instagram"
+    ]
+  },
+  "before": {
+    "url": "http://btschch.com/",
+    "domain": "btschch.com",
+    "finalUrl": "https://www.btschch.com/",
+    "title": "Home | BLACK THORN STUDIO 2.0",
+    "pages": 6,
+    "score": 41,
+    "assessedAt": "2026-12-03T14:00:57.772Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "stale-copyright",
+        "title": "Looks out of date",
+        "evidence": "Footer copyright reads 2021, 5 years ago."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/black-thorn-studio/",
+    "repoUrl": "https://github.com/tova-studio/black-thorn-studio",
+    "generator": "claude",
+    "accent": "#116dff",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-04T02:08:26.090Z"
+  }
+}
